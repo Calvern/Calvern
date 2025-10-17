@@ -1,6 +1,6 @@
 # Hi there, I'm Khai Vern 
 
-🎓 **Software Engineering Student** at Universiti Malaya  
+🎓 **4th Year Software Engineering Student** at Universiti Malaya  
 💻 Interested in Full-Stack Development, AI, and Blockchain 
 
 ---

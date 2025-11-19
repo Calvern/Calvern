@@ -1,18 +1,18 @@
 # Hi there, I'm Khai Vern 
 
 🎓 **Final Year Software Engineering Student** at Universiti Malaya  
-💻 Interested in Full-Stack Development, AI, and Blockchain 
+💻 Interested in Full-Stack Web Development
 
 ---
 
 ## About Me
-I’m a passionate software engineering student who enjoys designing and developing practical systems that solve real-world problems.  
-My current focus is on web application development, data analysis, and smart contract programming.
+I’m a passionate software engineering student who enjoys designing and developing practical applications that solve real-world problems.  
+My current focus is on web application development and smart contract programming.
 
 ---
 
 ## Technical Skills
-**Languages:** JavaScript, Python, Java, ,Solidity, SQL  
+**Languages:** JavaScript, Typescript, Python, Java, Solidity, SQL  
 **Frontend:** React, HTML, CSS, Bootstrap, Tailwind CSS  
 **Backend:** Node.js, Express.js, REST APIs  
 **Database:** MongoDB, MySQL  
